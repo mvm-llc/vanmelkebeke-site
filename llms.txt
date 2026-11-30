@@ -1,0 +1,15 @@
+# Van Melkebeke
+
+> Van Melkebeke LLC is a holding company founded and led by Maxime Van Melkebeke, based in New York and Puglia. It builds and operates projects across four pillars: art, sport, technology and land.
+
+## Pillars
+
+- Art: Art Advisory. High-value private sales and secondary market brokerage for private collectors and foundations. Over a decade of transactional experience across Christie's, Skarstedt, Salon 94 and Hauser & Wirth.
+- Sport: [PARTNER MATCH](https://partnermatch.io). A Slack-native tennis matching platform for players across New York's five boroughs.
+- Technology: [Star Pixel Games](https://starpixelgames.com). An indie mobile studio making safe, ad-free, COPPA-compliant games for children ages 4 and up.
+- Land: Restoration of an 18th-century trullo and lamia in an olive grove in Puglia. No public site yet.
+
+## Contact
+
+- Email: m@vanmelkebeke.com
+- Website: https://vanmelkebeke.com/
