@@ -4,7 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Van Melkebeke LLC</title>
-<meta name="description" content="Van Melkebeke LLC — Art, Sport, Technology. A New York-based holding company.">
+<meta name="description" content="Van Melkebeke LLC — Art, Sport, Technology, Land. A holding company based in New York and Puglia.">
+<link rel="canonical" href="https://vanmelkebeke.com/">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
@@ -12,9 +13,34 @@
 <meta property="og:image" content="https://vanmelkebeke.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:title" content="Van Melkebeke LLC — Art, Sport, Technology.">
-<meta property="og:description" content="A New York-based holding company.">
+<meta property="og:title" content="Van Melkebeke LLC — Art, Sport, Technology, Land.">
+<meta property="og:description" content="A holding company based in New York and Puglia.">
 <meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Van Melkebeke LLC",
+  "alternateName": "Van Melkebeke",
+  "url": "https://vanmelkebeke.com/",
+  "logo": "https://vanmelkebeke.com/mvm-logo-green.png",
+  "email": "m@vanmelkebeke.com",
+  "description": "A holding company based in New York and Puglia that builds and operates projects across four pillars: art, sport, technology and land.",
+  "founder": {
+    "@type": "Person",
+    "name": "Maxime Van Melkebeke"
+  },
+  "location": [
+    { "@type": "Place", "name": "New York", "address": { "@type": "PostalAddress", "addressLocality": "New York", "addressRegion": "NY", "addressCountry": "US" } },
+    { "@type": "Place", "name": "Puglia", "address": { "@type": "PostalAddress", "addressRegion": "Puglia", "addressCountry": "IT" } }
+  ],
+  "knowsAbout": ["Art advisory", "Secondary art market", "Tennis", "Children's mobile games", "Heritage restoration"],
+  "subOrganization": [
+    { "@type": "Organization", "name": "PARTNER MATCH", "url": "https://partnermatch.io", "description": "A Slack-native tennis matching platform for players in New York." },
+    { "@type": "Organization", "name": "Star Pixel Games", "url": "https://starpixelgames.com", "description": "An indie mobile studio making safe, ad-free games for children." }
+  ]
+}
+</script>
 <style>
 @font-face {
   font-family: 'GT Alpina Fine';
@@ -195,7 +221,7 @@ nav.scrolled .nav-logo { height: 30px; }
 
 .pillars-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   gap: 1px;
   max-width: 1280px;
   margin: 0 auto;
@@ -248,6 +274,26 @@ nav.scrolled .nav-logo { height: 30px; }
 }
 
 .pillar-link:hover { color: white; border-color: white; }
+
+.pillar-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 24px; list-style: none; }
+
+.pillar-tags li {
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.6);
+  border: 1px solid rgba(255,255,255,0.25);
+  padding: 4px 9px;
+}
+
+.pillar-status {
+  display: inline-block;
+  margin-top: 28px;
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.45);
+}
 
 /* ─── CONTACT ─── */
 .contact {
@@ -329,6 +375,17 @@ footer {
 
 .footer-links a:hover { color: white; }
 
+/* ─── TABLET ─── */
+@media (max-width: 1100px) {
+  .pillars-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* ─── REDUCED MOTION ─── */
+@media (prefers-reduced-motion: reduce) {
+  .hero-logo, .hero-title, .hero-sub { animation: none; opacity: 1; }
+  .about p, .pillar, .contact-inner { opacity: 1; transform: none; transition: none; }
+}
+
 /* ─── MOBILE ─── */
 @media (max-width: 768px) {
   nav { padding: 18px 24px; }
@@ -348,6 +405,7 @@ footer {
   }
 }
 </style>
+<noscript><style>.about p, .pillar, .contact-inner { opacity: 1; transform: none; }</style></noscript>
 </head>
 <body>
 
@@ -363,38 +421,48 @@ footer {
 <section class="hero">
   <img class="hero-logo" src="mvm-logo-hero.png" alt="VM">
   <h1 class="hero-title">Van Melkebeke</h1>
-  <p class="hero-sub">Art &middot; Sport &middot; Technology</p>
+  <p class="hero-sub">Art &middot; Sport &middot; Technology &middot; Land</p>
   <div class="hero-line"></div>
 </section>
 
 <section class="about" id="about">
   <p>
-    Van Melkebeke LLC is a New York-based holding company that builds and operates businesses across three pillars: art, sport, and consumer technology. The firm is founded and led by Maxime Van Melkebeke.
+    Van Melkebeke LLC is a holding company based in New York and Puglia that builds and operates projects across four pillars: art, sport, consumer technology, and land. The firm is founded and led by Maxime Van Melkebeke.
   </p>
 </section>
 
 <section class="pillars" id="pillars">
   <div class="pillars-header">
     <div class="pillars-label">Portfolio</div>
-    <h2 class="pillars-title">Three Pillars</h2>
+    <h2 class="pillars-title">Four Pillars</h2>
   </div>
   <div class="pillars-grid">
     <div class="pillar">
       <div class="pillar-num">01 &mdash; Art</div>
       <h3>Art Advisory</h3>
-      <p>High-value private sales and secondary market brokerage for private collectors and foundations, powered by proprietary AI-driven market intelligence. Over a decade of transactional experience across Christie&rsquo;s, Skarstedt, Salon 94, and Hauser &amp; Wirth.</p>
+      <p>Private sales and secondary market brokerage for collectors and foundations, powered by proprietary AI-driven market intelligence. Over a decade of transactions across Christie&rsquo;s, Skarstedt, Salon 94, and Hauser &amp; Wirth.</p>
+      <ul class="pillar-tags" aria-label="Locations"><li>New York</li><li>Puglia</li></ul>
     </div>
     <div class="pillar">
       <div class="pillar-num">02 &mdash; Sport</div>
       <h3>PARTNER MATCH</h3>
       <p>A Slack-native tennis matching platform connecting players across all five boroughs and skill levels. Type /match, find a partner, get on court.</p>
+      <ul class="pillar-tags" aria-label="Locations"><li>New York</li><li>Puglia</li></ul>
       <a class="pillar-link" href="https://partnermatch.io" target="_blank">partnermatch.io &rarr;</a>
     </div>
     <div class="pillar">
       <div class="pillar-num">03 &mdash; Technology</div>
       <h3>Star Pixel Games</h3>
-      <p>An indie mobile studio making safe, ad-free, COPPA-compliant games for children ages 4 and up. Its debut title, Color Catcher, is live on both app stores with two more in development.</p>
+      <p>An indie mobile studio making safe, ad-free, COPPA-compliant games for children ages 4 and up. Its debut, Color Catcher, is live on both app stores, with two more in development.</p>
+      <ul class="pillar-tags" aria-label="Locations"><li>Anywhere</li></ul>
       <a class="pillar-link" href="https://starpixelgames.com" target="_blank">starpixelgames.com &rarr;</a>
+    </div>
+    <div class="pillar">
+      <div class="pillar-num">04 &mdash; Land</div>
+      <h3>Heritage</h3>
+      <p>Restoration of an 18th-century trullo and lamia in an old olive grove overlooking the Adriatic. Every stone and tree tended in keeping with their historic character. Carefully mapped.</p>
+      <ul class="pillar-tags" aria-label="Locations"><li>Puglia</li></ul>
+      <span class="pillar-status">In progress</span>
     </div>
   </div>
 </section>
@@ -411,7 +479,7 @@ footer {
 <footer>
   <div class="footer-left">
     <img class="footer-logo" src="mvm-logo-white.png" alt="VM">
-    <span class="footer-copy">&copy; 2026 Van Melkebeke LLC &middot; New York</span>
+    <span class="footer-copy">&copy; 2026 Van Melkebeke LLC &middot; New York &middot; Puglia</span>
   </div>
   <div class="footer-links">
     <a href="https://partnermatch.io" target="_blank">PARTNER MATCH</a>
